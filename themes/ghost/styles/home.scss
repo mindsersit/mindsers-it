@@ -414,6 +414,12 @@
             font-weight: 600;
             text-decoration: none;
 
+            // an SVG: phones draw the ↗ character as an emoji
+            svg {
+                width: 0.8em;
+                height: 0.8em;
+            }
+
             &:hover {
                 text-decoration: underline;
             }

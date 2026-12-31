@@ -48,6 +48,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 -   Typographic characters (’ — … € →) fell back to the system font
 -   The FAQs, the shop's filters and the Ghost search button can be used with
     the keyboard
+-   The arrow in the home's product links showed as an emoji on phones
 -   Client logos, team and testimonial photos have a text alternative
 -   Ghost pages hide their title when "Show title and feature image" is off
 -   Two quick clicks on a cart drawer's "+" added one item, not two: a change
