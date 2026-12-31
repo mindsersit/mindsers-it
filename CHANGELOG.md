@@ -33,6 +33,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     instead of passing without building, checking or pushing anything
 -   A release also bumps the Shopify theme's `theme_version`, which now
     matches the packages
+-   Home: "Nos produits" lists Tokens On Me, then Unitae, then MyCellier, with
+    screenshots of their current public sites and Unitae's new icon
 
 ### Removed
 
