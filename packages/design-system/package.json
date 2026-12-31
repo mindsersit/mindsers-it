@@ -1,6 +1,6 @@
 {
   "name": "@mindsers/design-system",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Shared styles, fonts and scripts for the mindsers.it Ghost and Shopify themes",
   "private": true,
   "files": ["scss", "fonts", "js"]
